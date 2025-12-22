@@ -1,2 +1,4 @@
-# Eyerus-birthday-gift
-A special birthday webpage for my best friend with photo and heartfelt message.
+🎉 Happy Birthday Website
+
+A simple birthday website made with love ❤️  
+Created as a surprise birthday gift.
